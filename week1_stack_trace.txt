@@ -1,0 +1,33 @@
+Stack dump for PID 14280, thread 15104 (main thread, idle; most recent call last):
+  File "<frozen runpy>", line 201, in _run_module_as_main
+  File "<frozen runpy>", line 87, in _run_code
+  File "venv\Lib\site-packages\uvicorn\__main__.py", line 4, in <module>
+    uvicorn.main()
+  File "venv\Lib\site-packages\click\core.py", line 1653, in Command.__call__
+    return self.main(*args, **kwargs)
+  File "venv\Lib\site-packages\click\core.py", line 1560, in Command.main
+    rv = self.invoke(ctx)
+  File "venv\Lib\site-packages\click\core.py", line 1414, in Command.invoke
+    return ctx.invoke(self.callback, **ctx.params)
+  File "venv\Lib\site-packages\click\core.py", line 911, in Context.invoke
+    return callback(*args, **kwargs)
+  File "venv\Lib\site-packages\uvicorn\main.py", line 459, in main
+    run(
+  File "venv\Lib\site-packages\uvicorn\main.py", line 643, in run
+    server.run()
+  File "venv\Lib\site-packages\uvicorn\server.py", line 86, in Server.run
+    return asyncio_run(self.serve(sockets=sockets), loop_factory=self.config.get_loop_factory())
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python315\Lib\asyncio\runners.py", line 205, in run
+    return runner.run(main)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python315\Lib\asyncio\runners.py", line 128, in Runner.run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python315\Lib\asyncio\base_events.py", line 711, in BaseEventLoop.run_until_complete
+    self.run_forever()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python315\Lib\asyncio\base_events.py", line 682, in BaseEventLoop.run_forever
+    self._run_once()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python315\Lib\asyncio\base_events.py", line 2032, in BaseEventLoop._run_once
+    event_list = self._selector.select(timeout)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python315\Lib\asyncio\windows_events.py", line 445, in IocpProactor.select
+    self._poll(timeout)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python315\Lib\asyncio\windows_events.py", line 771, in IocpProactor._poll
+    status = _overlapped.GetQueuedCompletionStatus(self._iocp, ms)
